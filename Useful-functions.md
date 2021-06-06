@@ -50,3 +50,16 @@ Add an offset to the crown for a specific familiar, like so it's possible to cho
 `sewingMachineMod:addCrownOffset(familiar, offset)`
 * `familiar` [EntityFamiliar] : The familiar 
 * `hideCrown` [Vector] : The offset position of the crown
+
+
+## Commands
+
+The mod also have a command which allows you to ~~cheat~~ upgrade quickly your familiars for testing purpose.
+
+The command works as :
+`sewn up [super/ultra/[none]]`
+
+It upgrades every familiars. Depending on the parameter (none, super, ultra) the command will work as :
+* [none] : When the isn't parameters after `sewn up`, every familiars will be upgraded once, from normal to super or super to ultra.
+* [super] : Every familiars will be upgraded to super, unless they were already super or ultra.
+* [ultra] : every familiar will be upgraded to ultra, no matter their initial levels.
