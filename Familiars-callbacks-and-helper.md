@@ -129,3 +129,8 @@ Arguments :
 *`source` [EntityRef] : The source of the death.
 
 `sewingMachineMod.sewnFamiliars:customEnemyDies(familiar, functionName)`
+
+
+## Prevent a familiar from upgrades
+To prevent a familiar to be upgradable (for exemple for copy familiar of King Baby)
+`familiar:GetData().Sewn_noUpgrade = true`
