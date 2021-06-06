@@ -1,8 +1,10 @@
 ## Make your familiar upgradable
 
-`sewingMachineMod:makeFamiliarAvailable(familiarVariant, collectibleID, _function)`
+Make the familiar available for the Sewing Machine. This is the only function which is required.
+This function have to be called only once. After it is called, the given familiar will be ready to be upgraded (even if you didn't set upgrades).
+It works as other familiars, with two (and only two) upgrades.
 
-This function make the familiar available for Sewing Machine.
+`sewingMachineMod:makeFamiliarAvailable(familiarVariant, collectibleID, _function)`
 * `familiarVariant` [integer]: The Variant of the familiar which will be upgradable
 * `collectibleID` [integer]: The ID of the collectible which be displayed in the machine.
 * `_function` [function]: (Optional) The function which will be called right after the familiar is upgraded.
@@ -37,12 +39,14 @@ Add a description for familiars upgrades
 ## Handle crowns
 
 Hide or show the crown of a familiar
+
 `sewingMachineMod:hideCrown(familiar, hideCrown)`
 * `familiar` [EntityFamiliar] : The familiar 
 * `hideCrown` [boolean] : (optional) True to hide the crown, false otherwise. Default is true
 
 
 Add an offset to the crown for a specific familiar, like so it's possible to choose where the crown will be displayed
+
 `sewingMachineMod:addCrownOffset(familiar, offset)`
 * `familiar` [EntityFamiliar] : The familiar 
 * `hideCrown` [Vector] : The offset position of the crown
