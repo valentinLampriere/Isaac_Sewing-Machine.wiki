@@ -1,0 +1,48 @@
+## Make your familiar upgradable
+
+`sewingMachineMod:makeFamiliarAvailable(familiarVariant, collectibleID, _function)`
+
+This function make the familiar available for Sewing Machine.
+* `familiarVariant` [integer]: The Variant of the familiar which will be upgradable
+* `collectibleID` [integer]: The ID of the collectible which be displayed in the machine.
+* `_function` [function]: (Optional) The function which will be called right after the familiar is upgraded.
+
+
+## Check if a familiar is upgraded
+
+Check if a familiar is upgraded as SUPER (gold crown)
+
+`sewingMachineMod:isSuper(fData)`
+* `fData` [userdata] : Userdata of the familiar (get with familiar:GetData())
+
+
+Check if a familiar is upgraded as ULTRA (diamond crown)
+
+`sewingMachineMod:isUltra(fData)`
+* `fData` [userdata] : Userdata of the familiar (get with familiar:GetData())
+
+
+## EID Compatibility : Add description to familiars
+
+Add a description for familiars upgrades
+
+`sewingMachineMod:AddDescriptionsForFamiliar(familiarVariant, firstUpgrade, secondUpgrade, color, optionalName)`
+* `familiarVariant` [integer] : The Variant of the familiar which will be upgradable
+* `firstUpgrade` [string] : The text of the first upgrade. EID markups can be used.
+* `secondUpgrade` [string] : The text of the second upgrade. EID markups can be used.
+* `color` [table] : (Optional) A table which stores three values as {Red, Green, Blue}. Default is white. Note there is an option from MCM which disable this
+* `optionalName` [string] : (Optional) The name which will be displayed as the title of the description. Default is the collectible name.
+
+
+## Handle crowns
+
+Hide or show the crown of a familiar
+`sewingMachineMod:hideCrown(familiar, hideCrown)`
+* `familiar` [EntityFamiliar] : The familiar 
+* `hideCrown` [boolean] : (optional) True to hide the crown, false otherwise. Default is true
+
+
+Add an offset to the crown for a specific familiar, like so it's possible to choose where the crown will be displayed
+`sewingMachineMod:addCrownOffset(familiar, offset)`
+* `familiar` [EntityFamiliar] : The familiar 
+* `hideCrown` [Vector] : The offset position of the crown
