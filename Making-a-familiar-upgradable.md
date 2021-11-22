@@ -36,6 +36,9 @@ Sewn_API:AddCallback(Sewn_API.Enums.ModCallbacks.FAMILIAR_UPDATE, myFamiliarUpda
 Sewn_API:AddCallback(Sewn_API.Enums.ModCallbacks.FAMILIAR_UPDATE, myFamiliarUpdateUltra, familiarVariantID,  Sewn_API.Enums.FamiliarLevelFlag.FLAG_ULTRA)
 ```
 
+
+***
+
 As mentioned above, these callbacks aren't required for modded familiars. You might just want to get the level of the familiars you're working on. You can get the level (Super or Ultra) of the familiar with `Sewn_API.GetLevel` :
 ```lua
 local fData = familiar:GetData()
