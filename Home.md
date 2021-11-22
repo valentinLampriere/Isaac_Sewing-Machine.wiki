@@ -1,4 +1,4 @@
-# Welcome to the "Sewing Machine" documentation!
+# Welcome to the **Sewing Machine** documentation!
 
 
 ***
