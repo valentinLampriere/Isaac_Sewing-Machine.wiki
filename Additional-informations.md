@@ -1,0 +1,24 @@
+##Storing data in Sewing Machines
+
+You can store data in any entities in the game with :
+```lua
+local data = entity:GetData()
+data.x = y
+```
+For players, familiars and every entities with the flag "FLAG_PERSISTENT" data are persistent between rooms. For others they get reset on new rooms.
+
+Slot machines, and so Sewing Machine, aren't persistent so if you try to store data they will get reset on new rooms. Sometimes you'll need to store things in the machine, for example when Guppy's Hairball enter the machine the mod store it state, so when the player get it back it has the appropriate state.
+
+Sewing Machines have a special variable which is not reset on new rooms, you can access it with :
+```lua
+local mData = machine:GetData().SewingMachineData
+```
+The variable `SewingMachineData` is persistent and will not get reset on new rooms.
+
+## Useful variables
+
+**Sewn_noUpgrade** : Prevent the familiar from upgrades
+```lua
+local fData = familiar:GetData()
+fData.Sewn_noUpgrade
+```
