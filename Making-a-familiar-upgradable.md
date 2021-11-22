@@ -66,3 +66,4 @@ Sewn_API:AddFamiliarDescription(
     "Description for the Ultra upgrade"
 )
 ```
+Note : EID have to be enabled
