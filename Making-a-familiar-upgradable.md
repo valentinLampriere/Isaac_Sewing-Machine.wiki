@@ -17,7 +17,7 @@ This function allows the familiar with the ID `familiarVariantID` to go in the *
 
 ## Setting upgrades for a familiar
 
-**Sewing Machine** has been written to upgrade vanilla familiars. Many callbacks allow the mod to run code on events for vanilla familiars. You can use these callbacks for your modded familiars if needed (but this is not required for modded familiars).
+**Sewing Machine** has been written to upgrade vanilla familiars. Many callbacks allow the mod to run code on events for vanilla familiars. You can use these callbacks for your modded familiars if needed (but this is not required for modded familiars). A detailed page on how to use callbacks with arguments, return values can be found here : [Sewing Machine Mod Callbacks](https://github.com/valentinLampriere/Isaac_Sewing-Machine/wiki/Sewing-Machine-Mod-Callbacks)
 
 To register a **Sewing Machine** callback you can use the function `Sewn_API.AddCallback` as :
 ```lua
@@ -40,6 +40,8 @@ As mentioned above, these callbacks aren't required for modded familiars. You mi
 local fData = familiar:GetData()
 local level = Sewn_API:GetLevel(fData)
 ```
+
+Note : These functions can also be found on this page : [API functions](https://github.com/valentinLampriere/Isaac_Sewing-Machine/wiki/API-functions)
 
 ***
 
