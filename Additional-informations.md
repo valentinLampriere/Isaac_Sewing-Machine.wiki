@@ -1,4 +1,4 @@
-##Storing data in Sewing Machines
+## Storing data in Sewing Machines
 
 You can store data in any entities in the game with :
 ```lua
