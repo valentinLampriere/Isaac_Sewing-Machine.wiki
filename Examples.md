@@ -69,3 +69,9 @@ if Sewn_API then -- If Sewing Machine is enabled
     Sewn_API:AddCallback(Sewn_API.Enums.ModCallbacks.POST_FAMILIAR_NEW_ROOM, CactusMod.CactusNewRoom, CactusMod.FamiliarVariant, Sewn_API.Enums.FamiliarLevelFlag.FLAG_ULTRA)
 end
 ```
+
+***
+
+
+For more on how to use the Sewing Machine API, you can see the code in the mod folder.
+Every familiars can be found in `Sewing machine/sewn_scripts/entities/familiar/upgrades/vanilla`
