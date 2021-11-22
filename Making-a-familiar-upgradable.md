@@ -28,10 +28,10 @@ To register a **Sewing Machine** callback you can use the function :
 local function myFamiliarUpdateDefault(_, myFamiliar)
    -- Called each frames for the familiar (super and ultra)
 end
-local function myFamiliarUpdateUltra_, myFamiliar)
+local function myFamiliarUpdateUltra(_, myFamiliar)
    -- Called each frames for the ultra familiar
 end
 
 Sewn_API:AddCallback(Sewn_API.Enums.ModCallbacks.FAMILIAR_UPDATE, myFamiliarUpdateDefault, familiarVariantID)
-Sewn_API:AddCallback(Sewn_API.Enums.ModCallbacks.FAMILIAR_UPDATE, myFamiliarUpdateDefault, familiarVariantID,  Sewn_API.Enums.FamiliarLevelFlag.FLAG_ULTRA)
+Sewn_API:AddCallback(Sewn_API.Enums.ModCallbacks.FAMILIAR_UPDATE, myFamiliarUpdateUltra, familiarVariantID,  Sewn_API.Enums.FamiliarLevelFlag.FLAG_ULTRA)
 ```
