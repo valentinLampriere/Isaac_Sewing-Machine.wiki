@@ -56,3 +56,15 @@ if Sewn_API:IsSuper(fData) then end
 local fData = familiar:GetData()
 if Sewn_API:IsUltra(fData) then end
 ```
+
+
+## The EID support
+
+External Item Description (EID for short) is a must have mod which display items description. You can add upgrades descriptions when the familiar is in the Sewing Machine with :
+```lua
+Sewn_API:AddFamiliarDescription(
+    familiarVariantID,
+    "Description for the Super upgrade",
+    "Description for the Ultra upgrade"
+)
+```
