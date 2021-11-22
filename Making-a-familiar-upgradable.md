@@ -23,7 +23,7 @@ This function allows the familiar with the ID `familiarVariantID` to go in the *
 
 **Sewing Machine** has been written to upgrade vanilla familiars. Many callbacks allow the mod to run code on events for vanilla familiars. You can use these callbacks for your modded familiars if needed (but this is not required for modded familiars).
 
-To register a **Sewing Machine** callback you can use the function :
+To register a **Sewing Machine** callback you can use the function `Sewn_API.AddCallback` as :
 ```lua
 local function myFamiliarUpdateDefault(_, myFamiliar)
    -- Called each frames for the familiar (super and ultra)
@@ -34,4 +34,22 @@ end
 
 Sewn_API:AddCallback(Sewn_API.Enums.ModCallbacks.FAMILIAR_UPDATE, myFamiliarUpdateDefault, familiarVariantID)
 Sewn_API:AddCallback(Sewn_API.Enums.ModCallbacks.FAMILIAR_UPDATE, myFamiliarUpdateUltra, familiarVariantID,  Sewn_API.Enums.FamiliarLevelFlag.FLAG_ULTRA)
+```
+
+As mentioned above, these callbacks aren't required for modded familiars. You might just want to get the level of the familiars you're working on. You can get the level (Super or Ultra) of the familiar with `Sewn_API.GetLevel` :
+```lua
+local fData = familiar:GetData()
+local level = Sewn_API:GetLevel(fData)
+```
+
+***
+
+You can also just check if a familiar is Super (gold crown) or Ultra (diamond crown) with these functions :
+```lua
+local fData = familiar:GetData()
+if Sewn_API:IsSuper(fData) then end
+```
+```lua
+local fData = familiar:GetData()
+if Sewn_API:IsUltra(fData) then end
 ```
