@@ -21,7 +21,7 @@ This function allows the familiar with the ID `familiarVariantID` to go in the *
 
 ## Setting upgrades for a familiar
 
-**Sewing Machine** has been written to upgrade vanilla familiars. Many callbacks allow me to run code on events for vanilla familiars. You can use these callbacks for your modded familiars if needed (but this is not required for modded familiars).
+**Sewing Machine** has been written to upgrade vanilla familiars. Many callbacks allow the mod to run code on events for vanilla familiars. You can use these callbacks for your modded familiars if needed (but this is not required for modded familiars).
 
 To register a **Sewing Machine** callback you can use the function :
 ```lua
