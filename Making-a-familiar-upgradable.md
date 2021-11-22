@@ -1,7 +1,3 @@
-# Making a familiar upgradable
-
-
-***
 
 ## Set a familiar available for the **Sewing Machine**
 
