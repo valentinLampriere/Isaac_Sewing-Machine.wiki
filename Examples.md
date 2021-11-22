@@ -1,6 +1,8 @@
 # Examples of custom upgradable familiars
 
-Here is an example of a full upgraded familiar. This is just an example, the familiar itself is useless.
+## Example 1 : Cactus familiar
+
+Here is an example of a full upgraded familiar. This is just an example, the familiar itself is useless (and his upgrades as well).
 
 ```lua
 local CactusMod = RegisterMod("Cactus", 1);
