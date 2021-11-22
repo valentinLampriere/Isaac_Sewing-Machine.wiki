@@ -1,4 +1,3 @@
-# Examples of custom upgradable familiars
 
 ## Example 1 : Cactus familiar
 
