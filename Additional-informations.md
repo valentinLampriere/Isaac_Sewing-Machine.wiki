@@ -1,3 +1,10 @@
+The only global variable used by Sewing Machine is `Sewn_API`. You can easily check if the player has the mod enable with :
+```lua
+if Sewn_API then
+    -- Sewing Machine is enabled
+end
+```
+
 ## Storing data in Sewing Machines
 
 You can store data in any entities in the game with :
