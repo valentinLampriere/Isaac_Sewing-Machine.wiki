@@ -24,7 +24,7 @@ All those callbacks are accessible with :
 ```lua
 Sewn_API.Enums.ModCallbacks.[Name of the callback]
 ```
-
+You can find a list of all callbacks IDs in [API functions](https://github.com/valentinLampriere/Isaac_Sewing-Machine/wiki/API-functions)
 ***
 
 ### POST_MACHINE_UPDATE
