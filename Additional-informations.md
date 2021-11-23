@@ -29,3 +29,15 @@ The variable `SewingMachineData` is persistent and will not get reset on new roo
 local fData = familiar:GetData()
 fData.Sewn_noUpgrade
 ```
+
+**Sewn_upgradeLevel** : Store the actual level (permanent level) of a familiar
+```lua
+local fData = familiar:GetData()
+print(fData.Sewn_upgradeLevel)
+```
+
+**Sewn_upgradeLevel_temporary** : Store the temporary level of a familiar
+```lua
+local fData = familiar:GetData()
+print(fData.Sewn_upgradeLevel_temporary)
+```
