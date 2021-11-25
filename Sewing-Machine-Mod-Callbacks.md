@@ -34,12 +34,12 @@ Called each frames for each machines in the room.
 
 **Function argument(s) :**
 
-[Entity] : the slot machine
+* [Entity] : the slot machine
 
 **Optional argument(s) :**
 
-[number] : the slot machine variant. It will only be called for this machine variants (default : -1)
-[boolean] : Does the callback should be called when the machine is broken ? (default : false)
+* [number] : the slot machine variant. It will only be called for this machine variants (default : -1)
+* [boolean] : Does the callback should be called when the machine is broken ? (default : false)
 
 ***
 
@@ -50,12 +50,12 @@ Called when a player touch a machine. This is not called only once the player to
 
 **Function argument(s) :**
 
-[EntityPlayer] : the player who touch the machine
-[Entity] : the slot machine which is touched by the player
+* [EntityPlayer] : the player who touch the machine
+* [Entity] : the slot machine which is touched by the player
 
 **Optional argument(s) :**
 
-[number] : the slot machine variant. It will only be called for this machine variants (default : -1)
+* [number] : the slot machine variant. It will only be called for this machine variants (default : -1)
 
 ***
 
@@ -66,11 +66,11 @@ Called when a machine broke.
 
 **Function argument(s) :**
 
-[Entity] : the slot machine which broke
+* [Entity] : the slot machine which broke
 
 **Optional argument(s) :**
 
-[number] : the slot machine variant. It will only be called for this machine variants (default : -1)
+* [number] : the slot machine variant. It will only be called for this machine variants (default : -1)
 
 **Return value :**
 
@@ -86,7 +86,7 @@ Called on the first frame of a tear. The original "POST_TEAR_INIT" is broken, th
 
 **Function argument(s) :**
 
-[EntityTear] : the tear
+* [EntityTear] : the tear
 
 ***
 
@@ -97,13 +97,13 @@ Called when a familiar fire a tear.
 
 **Function argument(s) :**
 
-[EntityFamiliar] : the familiar who fire
-[EntityTear] : the fired tear
+* [EntityFamiliar] : the familiar who fire
+* [EntityTear] : the fired tear
 
 **Optional argument(s) :**
 
-[FamiliarVariant] : Familiar Variant so it is called only for the specified familiar
-[FamiliarLevelFlag] : A flag which correspond to the level of the familiar. The function will be called as long as the familiar level match this flag 
+* [FamiliarVariant] : Familiar Variant so it is called only for the specified familiar
+* [FamiliarLevelFlag] : A flag which correspond to the level of the familiar. The function will be called as long as the familiar level match this flag 
 
 
 ***
@@ -115,7 +115,7 @@ Called on the first frame of a laser. The original "POST_LASER_INIT" is broken, 
 
 **Function argument(s) :**
 
-[EntityLaser] : the fired laser
+* [EntityLaser] : the fired laser
 
 
 ***
@@ -127,13 +127,13 @@ Called when a familiar fire a laser.
 
 **Function argument(s) :**
 
-[EntityFamiliar] : the familiar who fire
-[EntityLaser] : the fired laser
+* [EntityFamiliar] : the familiar who fire
+* [EntityLaser] : the fired laser
 
 **Optional argument(s) :**
 
-[FamiliarVariant] : Familiar Variant so it is called only for the specified familiar
-[FamiliarLevelFlag] : A flag which correspond to the level of the familiar. The function will be called as long as the familiar level match this flag 
+* [FamiliarVariant] : Familiar Variant so it is called only for the specified familiar
+* [FamiliarLevelFlag] : A flag which correspond to the level of the familiar. The function will be called as long as the familiar level match this flag 
 
 
 ***
@@ -145,13 +145,13 @@ Called each frames when a familiar tear is updated.
 
 **Function argument(s) :**
 
-[EntityFamiliar] : the familiar who fire
-[EntityLaser] : the fired laser
+* [EntityFamiliar] : the familiar who fire
+* [EntityLaser] : the fired laser
 
 **Optional argument(s) :**
 
-[FamiliarVariant] : Familiar Variant so it is called only for the specified familiar
-[FamiliarLevelFlag] : A flag which correspond to the level of the familiar. The function will be called as long as the familiar level match this flag
+* [FamiliarVariant] : Familiar Variant so it is called only for the specified familiar
+* [FamiliarLevelFlag] : A flag which correspond to the level of the familiar. The function will be called as long as the familiar level match this flag
 
 
 ***
@@ -163,12 +163,12 @@ Called when a player get or lose a collectible. Note the collectible has to be s
 
 **Function argument(s) :**
 
-[EntityPlayer] : the player who get/lose the item
-[boolean] : true if he get the item, false if he lose it
+* [EntityPlayer] : the player who get/lose the item
+* [boolean] : true if he get the item, false if he lose it
 
 **Required argument(s) :**
 
-[CollectibleType] : The ID of the collectible
+* [CollectibleType] : The ID of the collectible
 
 
 ***
@@ -180,12 +180,12 @@ Called when a player get or lose a trinket. Note the trinket has to be set.
 
 **Function argument(s) :**
 
-[EntityPlayer] : the player who get/lose the trinket
-[boolean] : true if he get the trinket, false if he lose it
+* [EntityPlayer] : the player who get/lose the trinket
+* [boolean] : true if he get the trinket, false if he lose it
 
 **Required argument(s) :**
 
-[TrinketType] : The ID of the trinket
+* [TrinketType] : The ID of the trinket
 
 
 ***
@@ -198,15 +198,15 @@ At this point the familiar does not exist.
 
 **Function argument(s) :**
 
-[Entity] : The sewing machine
-[EntityPlayer] : The player who try to retrieve the familiar back
-[FamiliarVariant] : The variant of the familiar in the machine
-[FamiliarLevel] : The actual level of the familiar in the machine
-[boolean] : True if the player try to get the familiar back with an upgrade, false otherwise. It can be false when the player get the familiar back with Pin Cushion
+* [Entity] : The sewing machine
+* [EntityPlayer] : The player who try to retrieve the familiar back
+* [FamiliarVariant] : The variant of the familiar in the machine
+* [FamiliarLevel] : The actual level of the familiar in the machine
+* [boolean] : True if the player try to get the familiar back with an upgrade, false otherwise. It can be false when the player get the familiar back with Pin Cushion
 
 **Optional argument(s) :**
 
-[FamiliarVariant] : Familiar Variant so it is called only for the specified familiar
+* [FamiliarVariant] : Familiar Variant so it is called only for the specified familiar
 
 **Return value :**
 
@@ -222,15 +222,15 @@ Called after a familiar is taken back from a Sewing Machine.
 
 **Function argument(s) :**
 
-[EntityFamiliar] : The familiar which just spawns
-[EntityPlayer] : The player who retrieve the familiar
-[Entity] : The sewing machine
-[bool] : True if the familiar is upgraded, false otherwise (It can be false when the familiar has been retrieve with a bomb)
-[FamiliarLevel] : The new level of the familiar
+* [EntityFamiliar] : The familiar which just spawns
+* [EntityPlayer] : The player who retrieve the familiar
+* [Entity] : The sewing machine
+* [bool] : True if the familiar is upgraded, false otherwise (It can be false when the familiar has been retrieve with a bomb)
+* [FamiliarLevel] : The new level of the familiar
 
 **Optional argument(s) :**
 
-[FamiliarVariant] : Familiar Variant so it is called only for the specified familiar
+* [FamiliarVariant] : Familiar Variant so it is called only for the specified familiar
 
 **Return value :**
 
@@ -246,12 +246,12 @@ Called each frames for a familiar.
 
 **Function argument(s) :**
 
-[EntityFamiliar] : The familiar
+* [EntityFamiliar] : The familiar
 
 **Optional argument(s) :**
 
-[FamiliarVariant] : Familiar Variant so it is called only for the specified familiar
-[FamiliarLevelFlag] : A flag which correspond to the level of the familiar. The function will be called as long as the familiar level match this flag
+* [FamiliarVariant] : Familiar Variant so it is called only for the specified familiar
+* [FamiliarLevelFlag] : A flag which correspond to the level of the familiar. The function will be called as long as the familiar level match this flag
 
 
 ***
@@ -263,17 +263,17 @@ Called when a familiar hit an enemy. It is also called when a tear, a laser or a
 
 **Function argument(s) :**
 
-[EntityFamiliar] : The familiar which hit the npc
-[Entity] : The entity who take damage
-[float] : Damage amount
-[DamageFlags] : Damage flags
-[EntityRef] : The source of damage
-[int] : Damage countdown frames
+* [EntityFamiliar] : The familiar which hit the npc
+* [Entity] : The entity who take damage
+* [float] : Damage amount
+* [DamageFlags] : Damage flags
+* [EntityRef] : The source of damage
+* [int] : Damage countdown frames
 
 **Optional argument(s) :**
 
-[FamiliarVariant] : Familiar Variant so it is called only for the specified familiar
-[FamiliarLevelFlag] : A flag which correspond to the level of the familiar. The function will be called as long as the familiar level match this flag
+* [FamiliarVariant] : Familiar Variant so it is called only for the specified familiar
+* [FamiliarLevelFlag] : A flag which correspond to the level of the familiar. The function will be called as long as the familiar level match this flag
 
 
 ***
@@ -285,13 +285,13 @@ Called when a familiar kill an enemy. It is also called when a tear, a laser or 
 
 **Function argument(s) :**
 
-[EntityFamiliar] : The familiar which kill the npc
-[Entity] : The entity who die
+* [EntityFamiliar] : The familiar which kill the npc
+* [Entity] : The entity who die
 
 **Optional argument(s) :**
 
-[FamiliarVariant] : Familiar Variant so it is called only for the specified familiar
-[FamiliarLevelFlag] : A flag which correspond to the level of the familiar. The function will be called as long as the familiar level match this flag
+* [FamiliarVariant] : Familiar Variant so it is called only for the specified familiar
+* [FamiliarLevelFlag] : A flag which correspond to the level of the familiar. The function will be called as long as the familiar level match this flag
 
 
 ***
@@ -303,15 +303,15 @@ Called when a familiar play the specified animation.
 
 **Function argument(s) :**
 
-[EntityFamiliar] : The familiar which kill the npc
-[Sprite] : The sprite of the entity
+* [EntityFamiliar] : The familiar which kill the npc
+* [Sprite] : The sprite of the entity
 
 **Optional argument(s) :**
 
-[FamiliarVariant] : Familiar Variant so it is called only for the specified familiar
-[FamiliarLevelFlag] : A flag which correspond to the level of the familiar. The function will be called as long as the familiar level match this flag
-[string] : The name of the animation
-[...] : You can set several string so it will check each of them
+* [FamiliarVariant] : Familiar Variant so it is called only for the specified familiar
+* [FamiliarLevelFlag] : A flag which correspond to the level of the familiar. The function will be called as long as the familiar level match this flag
+* [string] : The name of the animation
+* [...] : You can set several string so it will check each of them
 
 
 ***
@@ -323,12 +323,12 @@ Called on a new room, for each familiars.
 
 **Function argument(s) :**
 
-[EntityFamiliar] : The familiar
+* [EntityFamiliar] : The familiar
 
 **Optional argument(s) :**
 
-[FamiliarVariant] : Familiar Variant so it is called only for the specified familiar
-[FamiliarLevelFlag] : A flag which correspond to the level of the familiar. The function will be called as long as the familiar level match this flag
+* [FamiliarVariant] : Familiar Variant so it is called only for the specified familiar
+* [FamiliarLevelFlag] : A flag which correspond to the level of the familiar. The function will be called as long as the familiar level match this flag
 
 
 ***
@@ -340,12 +340,12 @@ Called on a new level (stage), for each familiars.
 
 **Function argument(s) :**
 
-[EntityFamiliar] : The familiar
+* [EntityFamiliar] : The familiar
 
 **Optional argument(s) :**
 
-[FamiliarVariant] : Familiar Variant so it is called only for the specified familiar
-[FamiliarLevelFlag] : A flag which correspond to the level of the familiar. The function will be called as long as the familiar level match this flag
+* [FamiliarVariant] : Familiar Variant so it is called only for the specified familiar
+* [FamiliarLevelFlag] : A flag which correspond to the level of the familiar. The function will be called as long as the familiar level match this flag
 
 
 ***
@@ -357,13 +357,13 @@ Called when a familiar is upgraded. Warning : this is called for permanent and t
 
 **Function argument(s) :**
 
-[EntityFamiliar] : The familiar who is upgraded
-[boolean] : True if it is a permanent upgrade, false if it is a temporary upgrade
+* [EntityFamiliar] : The familiar who is upgraded
+* [boolean] : True if it is a permanent upgrade, false if it is a temporary upgrade
 
 **Optional argument(s) :**
 
-[FamiliarVariant] : Familiar Variant so it is called only for the specified familiar
-[FamiliarLevelFlag] : A flag which correspond to the level of the familiar. The function will be called as long as the familiar level match this flag
+* [FamiliarVariant] : Familiar Variant so it is called only for the specified familiar
+* [FamiliarLevelFlag] : A flag which correspond to the level of the familiar. The function will be called as long as the familiar level match this flag
 
 
 ***
@@ -375,14 +375,14 @@ Called when a familiar tear collide with something else.
 
 **Function argument(s) :**
 
-[EntityFamiliar] : The parent familiar of the tear
-[EntityTear] : The tear which collide
-[Entity] : The collider
+* [EntityFamiliar] : The parent familiar of the tear
+* [EntityTear] : The tear which collide
+* [Entity] : The collider
 
 **Optional argument(s) :**
 
-[FamiliarVariant] : Familiar Variant so it is called only for the specified familiar
-[FamiliarLevelFlag] : A flag which correspond to the level of the familiar. The function will be called as long as the familiar level match this flag
+* [FamiliarVariant] : Familiar Variant so it is called only for the specified familiar
+* [FamiliarLevelFlag] : A flag which correspond to the level of the familiar. The function will be called as long as the familiar level match this flag
 
 **Return value :**
 
@@ -398,12 +398,12 @@ Called for each familiars, when the player clean a room.
 
 **Function argument(s) :**
 
-[EntityFamiliar] : The familiar
+* [EntityFamiliar] : The familiar
 
 **Optional argument(s) :**
 
-[FamiliarVariant] : Familiar Variant so it is called only for the specified familiar
-[FamiliarLevelFlag] : A flag which correspond to the level of the familiar. The function will be called as long as the familiar level match this flag
+* [FamiliarVariant] : Familiar Variant so it is called only for the specified familiar
+* [FamiliarLevelFlag] : A flag which correspond to the level of the familiar. The function will be called as long as the familiar level match this flag
 
 
 ***
@@ -415,12 +415,12 @@ Called just before the familiar is put in the machine. Can be used to clean effe
 
 **Function argument(s) :**
 
-[EntityFamiliar] : The familiar
-[Entity] : The Sewing machine
+* [EntityFamiliar] : The familiar
+* [Entity] : The Sewing machine
 
 **Optional argument(s) :**
 
-[FamiliarVariant] : Familiar Variant so it is called only for the specified familiar
+* [FamiliarVariant] : Familiar Variant so it is called only for the specified familiar
 
 
 ***
@@ -432,12 +432,12 @@ Called when a familiar lose it upgrades (lose it crown)
 
 **Function argument(s) :**
 
-[EntityFamiliar] : The familiar
-[boolean] : True if it lose a permanent upgrade, false if it lose a temporary upgrade
+* [EntityFamiliar] : The familiar
+* [boolean] : True if it lose a permanent upgrade, false if it lose a temporary upgrade
 
 **Optional argument(s) :**
 
-[FamiliarVariant] : Familiar Variant so it is called only for the specified familiar
+* [FamiliarVariant] : Familiar Variant so it is called only for the specified familiar
 
 
 ***
@@ -449,14 +449,14 @@ When the game evaluate the cache of a player, call this to player's familiars
 
 **Function argument(s) :**
 
-[EntityFamiliar] : The familiar
-[CacheFlags] : The evaluated cache flags
+* [EntityFamiliar] : The familiar
+* [CacheFlags] : The evaluated cache flags
 
 **Optional argument(s) :**
 
-[FamiliarVariant] : Familiar Variant so it is called only for the specified familiar
-[FamiliarLevelFlag] : A flag which correspond to the level of the familiar. The function will be called as long as the familiar level match this flag
-[CacheFlags] : A cache flag so it is called only when this cache flag is evaluated
+* [FamiliarVariant] : Familiar Variant so it is called only for the specified familiar
+* [FamiliarLevelFlag] : A flag which correspond to the level of the familiar. The function will be called as long as the familiar level match this flag
+* [CacheFlags] : A cache flag so it is called only when this cache flag is evaluated
 
 
 ***
@@ -468,13 +468,13 @@ Called when a familiar collide with something else.
 
 **Function argument(s) :**
 
-[EntityFamiliar] : The familiar
-[Entity] : The entity which whom the familiar collide
+* [EntityFamiliar] : The familiar
+* [Entity] : The entity which whom the familiar collide
 
 **Optional argument(s) :**
 
-[FamiliarVariant] : Familiar Variant so it is called only for the specified familiar
-[FamiliarLevelFlag] : A flag which correspond to the level of the familiar. The function will be called as long as the familiar level match this flag
+* [FamiliarVariant] : Familiar Variant so it is called only for the specified familiar
+* [FamiliarLevelFlag] : A flag which correspond to the level of the familiar. The function will be called as long as the familiar level match this flag
 
 
 ***
@@ -486,15 +486,15 @@ Called when a the player's familiar take damage
 
 **Function argument(s) :**
 
-[EntityFamiliar] : The familiar
-[EntityPlayer] : The player who take damage
-[DamageFlags] : The damage flags
-[EntityRef] : The damage source
+* [EntityFamiliar] : The familiar
+* [EntityPlayer] : The player who take damage
+* [DamageFlags] : The damage flags
+* [EntityRef] : The damage source
 
 **Optional argument(s) :**
 
-[FamiliarVariant] : Familiar Variant so it is called only for the specified familiar
-[FamiliarLevelFlag] : A flag which correspond to the level of the familiar. The function will be called as long as the familiar level match this flag
+* [FamiliarVariant] : Familiar Variant so it is called only for the specified familiar
+* [FamiliarLevelFlag] : A flag which correspond to the level of the familiar. The function will be called as long as the familiar level match this flag
 
 
 ***
@@ -506,9 +506,9 @@ Called on the first familiar frame
 
 **Function argument(s) :**
 
-[EntityFamiliar] : The familiar
+* [EntityFamiliar] : The familiar
 
 **Optional argument(s) :**
 
-[FamiliarVariant] : Familiar Variant so it is called only for the specified familiar
-[FamiliarLevelFlag] : A flag which correspond to the level of the familiar. The function will be called as long as the familiar level match this flag
+* [FamiliarVariant] : Familiar Variant so it is called only for the specified familiar
+* [FamiliarLevelFlag] : A flag which correspond to the level of the familiar. The function will be called as long as the familiar level match this flag
