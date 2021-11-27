@@ -24,10 +24,10 @@ The variable `SewingMachineData` is persistent and will not get reset on new roo
 
 ## Useful variables
 
-**Sewn_noUpgrade** : Prevent the familiar from upgrades
+**Sewn_noUpgrade** : Prevent the familiar from upgrades. It store `Sewn_API.Enums.NoUpgrade`, see [NoUpgrade enum](https://github.com/valentinLampriere/Isaac_Sewing-Machine/wiki/API-functions-and-enums#noupgrade)
 ```lua
 local fData = familiar:GetData()
-fData.Sewn_noUpgrade
+fData.Sewn_noUpgrade = Sewn_API.Enums.NoUpgrade.MACHINE
 ```
 
 **Sewn_upgradeLevel** : Store the actual level (permanent level) of a familiar
