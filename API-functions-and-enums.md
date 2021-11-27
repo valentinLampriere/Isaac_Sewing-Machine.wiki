@@ -40,6 +40,12 @@
 * FLAG_SUPER
 * FLAG_ULTRA
 
+### NoUpgrade
+* NONE
+* MACHINE
+* TEMPORARY
+* ANY
+
 ## Functions
 
 ### Is Super
