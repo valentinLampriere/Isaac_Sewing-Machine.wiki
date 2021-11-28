@@ -95,11 +95,13 @@ Sewn_API:MakeFamiliarAvailable(familiarVariant, collectibleID)
 ### Add Familiar Description
 Add an EID description for familiar upgrades
 ```lua
-Sewn_API:AddFamiliarDescription(familiarVariant, upgradeSuper, upgradeUltra)
+Sewn_API:AddFamiliarDescription(familiarVariant, upgradeSuper, upgradeUltra, color, optionalName)
 ```
 * [FamiliarVariant] familiarVariant
 * [string] upgradeSuper : The text which will be seen for the SUPER upgrade
 * [string] upgradeUltra : The text which will be seen for the ULTRA upgrade
+* [table] color (optional) : The color of the familiar name text. It is a table with 3 numbers [0, 1]. Ex : {1, 0.8, 0.4}
+* [string] optionalName (optional) : The name of the familiar, will be displayed as the title. If not set the name of the associated collectible is taken. Note : it is marked optional but due to the last repentance patch it is impossible to get the name of collectibles, so it is recommended to enter the name of the familiar
 
 
 ***
