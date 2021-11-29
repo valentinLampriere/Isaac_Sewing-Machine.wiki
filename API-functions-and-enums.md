@@ -106,6 +106,24 @@ Sewn_API:AddFamiliarDescription(familiarVariant, upgradeSuper, upgradeUltra, col
 
 ***
 
+### Add Encyclopedia Upgrade
+Add a wiki for familiar upgrades in the Encyclopedia. This will be added in the familiar item wiki.
+
+It is possible to add 3 sections : Super upgrade, Ultra upgrade, Notes for additional informations.
+
+By default the EID description is used in the Encyclopedia.
+
+```lua
+Sewn_API:AddEncyclopediaUpgrade(familiarVariant, wikiUpgradeSuper, wikiUpgradeUltra, wikiNotes)
+```
+* [FamiliarVariant] familiarVariant
+* [string] wikiUpgradeSuper (optional) : The wiki of the super upgrade. If not set, it will choose the EID description
+* [string] wikiUpgradeUltra (optional) : The wiki of the ultra upgrade. If not set, it will choose the EID description
+* [string] wikiNotes (optional) : Additional notes for the upgrade.
+
+
+***
+
 ### Add Callback
 Add a callback related to Sewing Machines and upgrades
 ```lua
