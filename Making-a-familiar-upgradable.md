@@ -67,3 +67,16 @@ Sewn_API:AddFamiliarDescription(
 )
 ```
 Note : EID have to be enabled
+
+## The Encyclopedia support
+
+You can also add a familiar upgrades wiki in the Encyclopedia. By default the mod will add the EID description in the Encyclopedia, but you can write what you want with :
+```lua
+Sewn_API:AddEncyclopediaUpgrade(
+    familiarVariantID,
+    "Wiki for the Super upgrade",
+    "Wiki for the Ultra upgrade",
+    "Additional notes"
+)
+```
+Note : Encyclopedia have to be enabled
