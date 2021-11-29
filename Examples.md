@@ -59,6 +59,13 @@ if Sewn_API then -- If Sewing Machine is enabled
         "Fire tears in all directions every 3 seconds",
         "Fire more tears every 3 seconds#Dance when clearing a room"
     )
+    -- Add Encyclopedia support
+    Sewn_API:AddEncyclopediaUpgrade(
+        CactusMod.FamiliarVariant,
+        nil, -- nil to add the default EID description for super upgrade
+        "Fire 10 tears instead of 6 every 3 seconds#Dance when clearing a room for no reasons",
+        "This is a test familiar, no mods use it...for now"
+    )
 
     -- Add more callbacks
     -- This isn't required, you can do all the logic in the standard "MC_FAMILIAR_UPDATE" callback
