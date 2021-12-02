@@ -103,7 +103,7 @@ Called when a familiar fire a tear.
 **Optional argument(s) :**
 
 * [FamiliarVariant] : Familiar Variant so it is called only for the specified familiar
-* [FamiliarLevelFlag] : A flag which correspond to the level of the familiar. The function will be called as long as the familiar level match this flag 
+* [FamiliarLevelFlag] (optional) : A flag which correspond to the level of the familiar. The function will be called as long as the familiar level match this flag. By default the flag is set to Super + Ultra
 
 
 ***
@@ -133,7 +133,7 @@ Called when a familiar fire a laser.
 **Optional argument(s) :**
 
 * [FamiliarVariant] : Familiar Variant so it is called only for the specified familiar
-* [FamiliarLevelFlag] : A flag which correspond to the level of the familiar. The function will be called as long as the familiar level match this flag 
+* [FamiliarLevelFlag] (optional) : A flag which correspond to the level of the familiar. The function will be called as long as the familiar level match this flag. By default the flag is set to Super + Ultra
 
 
 ***
@@ -151,7 +151,7 @@ Called each frames when a familiar tear is updated.
 **Optional argument(s) :**
 
 * [FamiliarVariant] : Familiar Variant so it is called only for the specified familiar
-* [FamiliarLevelFlag] : A flag which correspond to the level of the familiar. The function will be called as long as the familiar level match this flag
+* [FamiliarLevelFlag] (optional) : A flag which correspond to the level of the familiar. The function will be called as long as the familiar level match this flag. By default the flag is set to Super + Ultra
 
 
 ***
@@ -251,7 +251,7 @@ Called each frames for a familiar.
 **Optional argument(s) :**
 
 * [FamiliarVariant] : Familiar Variant so it is called only for the specified familiar
-* [FamiliarLevelFlag] : A flag which correspond to the level of the familiar. The function will be called as long as the familiar level match this flag
+* [FamiliarLevelFlag] (optional) : A flag which correspond to the level of the familiar. The function will be called as long as the familiar level match this flag. By default the flag is set to Super + Ultra
 
 
 ***
@@ -273,7 +273,7 @@ Called when a familiar hit an enemy. It is also called when a tear, a laser or a
 **Optional argument(s) :**
 
 * [FamiliarVariant] : Familiar Variant so it is called only for the specified familiar
-* [FamiliarLevelFlag] : A flag which correspond to the level of the familiar. The function will be called as long as the familiar level match this flag
+* [FamiliarLevelFlag] (optional) : A flag which correspond to the level of the familiar. The function will be called as long as the familiar level match this flag. By default the flag is set to Super + Ultra
 
 
 ***
@@ -291,7 +291,7 @@ Called when a familiar kill an enemy. It is also called when a tear, a laser or 
 **Optional argument(s) :**
 
 * [FamiliarVariant] : Familiar Variant so it is called only for the specified familiar
-* [FamiliarLevelFlag] : A flag which correspond to the level of the familiar. The function will be called as long as the familiar level match this flag
+* [FamiliarLevelFlag] (optional) : A flag which correspond to the level of the familiar. The function will be called as long as the familiar level match this flag. By default the flag is set to Super + Ultra
 
 
 ***
@@ -309,7 +309,7 @@ Called when a familiar play the specified animation.
 **Optional argument(s) :**
 
 * [FamiliarVariant] : Familiar Variant so it is called only for the specified familiar
-* [FamiliarLevelFlag] : A flag which correspond to the level of the familiar. The function will be called as long as the familiar level match this flag
+* [FamiliarLevelFlag] (optional) : A flag which correspond to the level of the familiar. The function will be called as long as the familiar level match this flag. By default the flag is set to Super + Ultra, set this to nil to use the default value.
 * [string] : The name of the animation
 * [...] : You can set several string so it will check each of them
 
@@ -328,7 +328,7 @@ Called on a new room, for each familiars.
 **Optional argument(s) :**
 
 * [FamiliarVariant] : Familiar Variant so it is called only for the specified familiar
-* [FamiliarLevelFlag] : A flag which correspond to the level of the familiar. The function will be called as long as the familiar level match this flag
+* [FamiliarLevelFlag] (optional) : A flag which correspond to the level of the familiar. The function will be called as long as the familiar level match this flag. By default the flag is set to Super + Ultra
 
 
 ***
@@ -345,7 +345,7 @@ Called on a new level (stage), for each familiars.
 **Optional argument(s) :**
 
 * [FamiliarVariant] : Familiar Variant so it is called only for the specified familiar
-* [FamiliarLevelFlag] : A flag which correspond to the level of the familiar. The function will be called as long as the familiar level match this flag
+* [FamiliarLevelFlag] (optional) : A flag which correspond to the level of the familiar. The function will be called as long as the familiar level match this flag. By default the flag is set to Super + Ultra
 
 
 ***
@@ -363,7 +363,7 @@ Called when a familiar is upgraded. Warning : this is called for permanent and t
 **Optional argument(s) :**
 
 * [FamiliarVariant] : Familiar Variant so it is called only for the specified familiar
-* [FamiliarLevelFlag] : A flag which correspond to the level of the familiar. The function will be called as long as the familiar level match this flag
+* [FamiliarLevelFlag] (optional) : A flag which correspond to the level of the familiar. The function will be called as long as the familiar level match this flag. By default the flag is set to Super + Ultra
 
 
 ***
@@ -382,7 +382,7 @@ Called when a familiar tear collide with something else.
 **Optional argument(s) :**
 
 * [FamiliarVariant] : Familiar Variant so it is called only for the specified familiar
-* [FamiliarLevelFlag] : A flag which correspond to the level of the familiar. The function will be called as long as the familiar level match this flag
+* [FamiliarLevelFlag] (optional) : A flag which correspond to the level of the familiar. The function will be called as long as the familiar level match this flag. By default the flag is set to Super + Ultra
 
 **Return value :**
 
@@ -403,7 +403,7 @@ Called for each familiars, when the player clean a room.
 **Optional argument(s) :**
 
 * [FamiliarVariant] : Familiar Variant so it is called only for the specified familiar
-* [FamiliarLevelFlag] : A flag which correspond to the level of the familiar. The function will be called as long as the familiar level match this flag
+* [FamiliarLevelFlag] (optional) : A flag which correspond to the level of the familiar. The function will be called as long as the familiar level match this flag. By default the flag is set to Super + Ultra
 
 
 ***
@@ -455,7 +455,7 @@ When the game evaluate the cache of a player, call this to player's familiars
 **Optional argument(s) :**
 
 * [FamiliarVariant] : Familiar Variant so it is called only for the specified familiar
-* [FamiliarLevelFlag] : A flag which correspond to the level of the familiar. The function will be called as long as the familiar level match this flag
+* [FamiliarLevelFlag] (optional) : A flag which correspond to the level of the familiar. The function will be called as long as the familiar level match this flag. By default the flag is set to Super + Ultra
 * [CacheFlags] : A cache flag so it is called only when this cache flag is evaluated
 
 
@@ -474,7 +474,7 @@ Called when a familiar collide with something else.
 **Optional argument(s) :**
 
 * [FamiliarVariant] : Familiar Variant so it is called only for the specified familiar
-* [FamiliarLevelFlag] : A flag which correspond to the level of the familiar. The function will be called as long as the familiar level match this flag
+* [FamiliarLevelFlag] (optional) : A flag which correspond to the level of the familiar. The function will be called as long as the familiar level match this flag. By default the flag is set to Super + Ultra
 
 
 ***
@@ -494,7 +494,7 @@ Called when a the player's familiar take damage
 **Optional argument(s) :**
 
 * [FamiliarVariant] : Familiar Variant so it is called only for the specified familiar
-* [FamiliarLevelFlag] : A flag which correspond to the level of the familiar. The function will be called as long as the familiar level match this flag
+* [FamiliarLevelFlag] (optional) : A flag which correspond to the level of the familiar. The function will be called as long as the familiar level match this flag. By default the flag is set to Super + Ultra
 
 
 ***
@@ -511,4 +511,4 @@ Called on the first familiar frame
 **Optional argument(s) :**
 
 * [FamiliarVariant] : Familiar Variant so it is called only for the specified familiar
-* [FamiliarLevelFlag] : A flag which correspond to the level of the familiar. The function will be called as long as the familiar level match this flag
+* [FamiliarLevelFlag] (optional) : A flag which correspond to the level of the familiar. The function will be called as long as the familiar level match this flag. By default the flag is set to Super + Ultra
