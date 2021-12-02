@@ -11,6 +11,12 @@ Sewn_API:MakeFamiliarAvailable(familiarVariantID, CollectibleID)
 
 This function allows the familiar with the ID `familiarVariantID` to go in the **Sewing Machine**. It do not have any upgrades yet, upgrades can be added by linking functions to callbacks (like for the Isaac API).
 
+Please note that you'll want to check if Sewing Machine is enabled first with :
+```lua
+if Sewn_API then
+   -- Sewing Machine is enabled
+end
+```
 
 ***
 
