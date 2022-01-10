@@ -69,7 +69,9 @@ External Item Description (EID for short) is a must have mod which display items
 Sewn_API:AddFamiliarDescription(
     familiarVariantID,
     "Description for the Super upgrade",
-    "Description for the Ultra upgrade"
+    "Description for the Ultra upgrade",
+    {1, 0, 0}, -- Optional, default is {1, 1, 1} (white)
+    "Familiar Optional Name" -- Optional, default is the name of the collectible
 )
 ```
 Note : EID have to be enabled
