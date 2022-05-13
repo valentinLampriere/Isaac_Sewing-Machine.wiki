@@ -39,6 +39,7 @@
 * FLAG_NORMAL
 * FLAG_SUPER
 * FLAG_ULTRA
+* FLAG_ANY
 
 ### NoUpgrade
 * NONE
