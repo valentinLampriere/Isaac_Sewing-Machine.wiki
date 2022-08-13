@@ -88,7 +88,8 @@ Make the given faliliar available for Sewing Machine.
 Sewn_API:MakeFamiliarAvailable(familiarVariant, collectibleID)
 ```
 * [FamiliarVariant] familiarVariant
-* [CollectibleType] (optional) collectibleID : The collectible associated to the familiar. The sprite for this collectible will be seen in the Sewing Machine. If not set, a question mark will be displayed in the Sewing Machine
+* [CollectibleType] (optional) collectibleID : The collectible associated to the familiar. The sprite for this collectible will be seen in the Sewing Machine.
+* [Sprite] (optional) : The sprite to display in the machine. If not set, take the sprite from the collectible. If both aren't set, a question mark will be displayed.
 
 
 ***
