@@ -275,6 +275,8 @@ Called when a familiar hit an enemy. It is also called when a tear, a laser or a
 * [FamiliarVariant] : Familiar Variant so it is called only for the specified familiar
 * [FamiliarLevelFlag] (optional) : A flag which correspond to the level of the familiar. The function will be called as long as the familiar level match this flag. By default the flag is set to Super + Ultra
 
+**Return value :**
+Return false to ignore the damage.
 
 ***
 
